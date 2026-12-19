@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0c44e"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.85">
+      <stop offset="0" stop-color="#2b2820"/>
+      <stop offset="1" stop-color="#141310"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="url(#bg)"/>
+  <circle cx="256" cy="218" r="120" fill="none" stroke="url(#gold)" stroke-width="10"/>
+  <text x="256" y="298" text-anchor="middle" font-family="'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif" font-weight="900" font-size="205" fill="url(#gold)">7</text>
+  <circle cx="176" cy="402" r="15" fill="url(#gold)" opacity="0.55"/>
+  <circle cx="256" cy="402" r="19" fill="url(#gold)"/>
+  <circle cx="336" cy="402" r="15" fill="url(#gold)" opacity="0.55"/>
+</svg>
